@@ -90,7 +90,7 @@ def validate_crop(dataset, crs, grid, width, height, assets):
 
 def crop_grid(scene, footprints):
     props = scene["properties"]
-    crs = f"EPSG:{props['proj:epsg']}"
+    crs = props.get("proj:code") or f"EPSG:{props['proj:epsg']}"
     native = Affine(*props["proj:transform"][:6])
     shapes = {name: transform_geom("EPSG:4326", crs, footprints[name]) for name in REGIONS}
     west, south, east, north = zip(*(bounds(shape) for shape in shapes.values()))
@@ -158,9 +158,9 @@ def screen_qa(scene, footprints, *, data=DATA):
     return row_data
 
 
-def write_csv(filename, rows, *, empty_fields=()):
+def write_csv(filename, rows, *, empty_fields=(), site=SITE):
     fields = list(rows[0]) if rows else empty_fields
-    with (SITE / filename).open("w", newline="", encoding="utf-8") as stream:
+    with (site / filename).open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         writer.writerows(rows)

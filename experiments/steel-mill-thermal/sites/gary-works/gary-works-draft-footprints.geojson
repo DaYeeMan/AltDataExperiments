@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "furnace_area",
+        "description": "No. 14 furnace and stove area",
+        "source": "Esri World Imagery; furnace corroborated by OpenStreetMap way 442152067 and the EPA stove-stack record"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.3283778,
+              41.6214
+            ],
+            [
+              -87.3275,
+              41.6214
+            ],
+            [
+              -87.3269222,
+              41.6207667
+            ],
+            [
+              -87.3269222,
+              41.6196889
+            ],
+            [
+              -87.3282667,
+              41.6196333
+            ],
+            [
+              -87.3283778,
+              41.6214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_a",
+        "description": "West-bank open storage and rail yard",
+        "source": "Esri World Imagery; furnace corroborated by OpenStreetMap way 442152067 and the EPA stove-stack record"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.3267667,
+              41.6192
+            ],
+            [
+              -87.3255,
+              41.6192
+            ],
+            [
+              -87.3255,
+              41.6174889
+            ],
+            [
+              -87.3267667,
+              41.6174889
+            ],
+            [
+              -87.3267667,
+              41.6192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_b",
+        "description": "East-bank open bulk-materials yard",
+        "source": "Esri World Imagery; furnace corroborated by OpenStreetMap way 442152067 and the EPA stove-stack record"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.3228444,
+              41.6191333
+            ],
+            [
+              -87.3212889,
+              41.6191333
+            ],
+            [
+              -87.3212889,
+              41.6177667
+            ],
+            [
+              -87.3228444,
+              41.6177667
+            ],
+            [
+              -87.3228444,
+              41.6191333
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
