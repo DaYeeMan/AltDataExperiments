@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "furnace_area",
+        "description": "Draft C furnace and stove area",
+        "source": "Esri World Imagery, with the C blast furnace stove stack located from EPA docket EPA-HQ-OAR-2002-0083-0711."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.1574219,
+              42.3049063
+            ],
+            [
+              -83.1570469,
+              42.3039688
+            ],
+            [
+              -83.1565156,
+              42.30325
+            ],
+            [
+              -83.1558281,
+              42.3036094
+            ],
+            [
+              -83.1563906,
+              42.3047187
+            ],
+            [
+              -83.1567969,
+              42.3051719
+            ],
+            [
+              -83.1574219,
+              42.3049063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_a",
+        "description": "Draft paved storage area northeast of Furnace C",
+        "source": "Esri World Imagery, with the C blast furnace stove stack located from EPA docket EPA-HQ-OAR-2002-0083-0711."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.1547031,
+              42.3075
+            ],
+            [
+              -83.1541875,
+              42.3062031
+            ],
+            [
+              -83.1531719,
+              42.3064688
+            ],
+            [
+              -83.15375,
+              42.3076563
+            ],
+            [
+              -83.1547031,
+              42.3075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_b",
+        "description": "Draft open industrial area southeast of Furnace C",
+        "source": "Esri World Imagery, with the C blast furnace stove stack located from EPA docket EPA-HQ-OAR-2002-0083-0711."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.1537813,
+              42.3017187
+            ],
+            [
+              -83.1531875,
+              42.300125
+            ],
+            [
+              -83.1520781,
+              42.3003594
+            ],
+            [
+              -83.1526406,
+              42.3015938
+            ],
+            [
+              -83.1537813,
+              42.3017187
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

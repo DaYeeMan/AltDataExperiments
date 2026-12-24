@@ -3,9 +3,10 @@
 import json
 
 from measure_cleveland import HERE, read_scenes, screen_qa, write_csv
+from site_paths import site_directory
 
 
-SITE = HERE / "sites" / "gary-works"
+SITE = site_directory("gary-works")
 DATA = HERE / "data" / "gary-works"
 BBOX = "-87.338,41.614,-87.318,41.627"
 INTERVAL = "2026-04-01T00:00:00Z/2026-09-30T23:59:59Z"

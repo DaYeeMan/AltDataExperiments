@@ -16,10 +16,11 @@ from rasterio.warp import transform_geom
 from rasterio.windows import Window, from_bounds, transform
 
 from check_landsat import COLLECTION, HOST, read_json
+from site_paths import site_directory
 
 
 HERE = Path(__file__).resolve().parents[1]
-SITE = HERE / "sites" / "cleveland"
+SITE = site_directory("cleveland")
 DATA = HERE / "data" / "cleveland"
 REGIONS = ("furnace_area", "yard_a", "yard_b")
 MIN_COVERAGE = 0.70

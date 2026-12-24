@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "furnace_area",
+        "description": "Provisional No. 3 furnace and stove area",
+        "source": "Manual photo match using Esri World Imagery and Usiminas' March 2023 Alto-Forno 3 feature. Furnace attribution is provisional."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -42.5397911,
+              -19.4819733
+            ],
+            [
+              -42.5396756,
+              -19.4828978
+            ],
+            [
+              -42.5393022,
+              -19.4832444
+            ],
+            [
+              -42.5386356,
+              -19.4834667
+            ],
+            [
+              -42.5380933,
+              -19.4832444
+            ],
+            [
+              -42.5379689,
+              -19.4825333
+            ],
+            [
+              -42.5384133,
+              -19.4820267
+            ],
+            [
+              -42.5388222,
+              -19.4817778
+            ],
+            [
+              -42.5393733,
+              -19.4816444
+            ],
+            [
+              -42.5397911,
+              -19.4819733
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_a",
+        "description": "Draft northwest open industrial ground",
+        "source": "Manual photo match using Esri World Imagery and Usiminas' March 2023 Alto-Forno 3 feature. Furnace attribution is provisional."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -42.5407867,
+              -19.4811378
+            ],
+            [
+              -42.5406267,
+              -19.4816267
+            ],
+            [
+              -42.5397556,
+              -19.4814489
+            ],
+            [
+              -42.5399422,
+              -19.4810489
+            ],
+            [
+              -42.5407867,
+              -19.4811378
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_b",
+        "description": "Draft southern industrial yard",
+        "source": "Manual photo match using Esri World Imagery and Usiminas' March 2023 Alto-Forno 3 feature. Furnace attribution is provisional."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -42.5386444,
+              -19.4845067
+            ],
+            [
+              -42.5384311,
+              -19.4850756
+            ],
+            [
+              -42.5375778,
+              -19.4848889
+            ],
+            [
+              -42.5378178,
+              -19.4844178
+            ],
+            [
+              -42.5386444,
+              -19.4845067
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

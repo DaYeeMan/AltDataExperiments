@@ -6,10 +6,11 @@ import json
 
 from compare_yard_controls import TEMPERATURE_FIELDS
 from measure_cleveland import HERE, MIN_COVERAGE, measure, read_scenes, screen_qa, write_csv
+from site_paths import site_directory
 
 
 INTERVAL = "2023-06-20T00:00:00Z/2023-12-17T23:59:59Z"
-SITE = HERE / "sites" / "granite-city"
+SITE = site_directory("granite-city")
 BBOX = "-90.148,38.681,-90.113,38.702"
 IDLE_INTERVAL = "2024-01-01T00:00:00Z/2024-12-31T23:59:59Z"
 

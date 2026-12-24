@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "furnace_area",
+        "description": "Draft Lake Erie blast furnace and stove area",
+        "source": "Esri World Imagery; furnace location checked against the key plan on page 153 of the Lake Erie Shoreline Hazard Mapping Technical Report."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.10125,
+              42.8003077
+            ],
+            [
+              -80.1014808,
+              42.7997692
+            ],
+            [
+              -80.1012115,
+              42.7992115
+            ],
+            [
+              -80.1005962,
+              42.79875
+            ],
+            [
+              -80.0997885,
+              42.7989038
+            ],
+            [
+              -80.0989808,
+              42.79925
+            ],
+            [
+              -80.0987115,
+              42.8000962
+            ],
+            [
+              -80.0991538,
+              42.8006346
+            ],
+            [
+              -80.0997692,
+              42.8009615
+            ],
+            [
+              -80.1003846,
+              42.8008077
+            ],
+            [
+              -80.10125,
+              42.8003077
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_a",
+        "description": "Draft open industrial ground north of the furnace",
+        "source": "Esri World Imagery; furnace location checked against the key plan on page 153 of the Lake Erie Shoreline Hazard Mapping Technical Report."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.0985192,
+              42.8020192
+            ],
+            [
+              -80.0981923,
+              42.8012308
+            ],
+            [
+              -80.0964423,
+              42.8017115
+            ],
+            [
+              -80.0969231,
+              42.8024423
+            ],
+            [
+              -80.0985192,
+              42.8020192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_b",
+        "description": "Draft open rail-side ground southwest of the furnace",
+        "source": "Esri World Imagery; furnace location checked against the key plan on page 153 of the Lake Erie Shoreline Hazard Mapping Technical Report."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.1033462,
+              42.7981538
+            ],
+            [
+              -80.1029615,
+              42.7972692
+            ],
+            [
+              -80.1014808,
+              42.7978077
+            ],
+            [
+              -80.1019231,
+              42.7986731
+            ],
+            [
+              -80.1033462,
+              42.7981538
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

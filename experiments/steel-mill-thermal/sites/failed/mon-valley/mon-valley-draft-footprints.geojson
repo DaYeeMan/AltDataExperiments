@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "furnace_area",
+        "description": "Draft No. 3 furnace and cast-house area",
+        "source": "Draft from Esri World Imagery, with No. 3 furnace and cast house identified from OpenStreetMap ways 870913211 and 868817378."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.8572375,
+              40.3942125
+            ],
+            [
+              -79.8571375,
+              40.393175
+            ],
+            [
+              -79.85615,
+              40.3929
+            ],
+            [
+              -79.8557625,
+              40.39315
+            ],
+            [
+              -79.8558,
+              40.393725
+            ],
+            [
+              -79.856275,
+              40.39395
+            ],
+            [
+              -79.8572375,
+              40.3942125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_a",
+        "description": "Draft west industrial yard",
+        "source": "Draft from Esri World Imagery, with No. 3 furnace and cast house identified from OpenStreetMap ways 870913211 and 868817378."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.86065,
+              40.3954
+            ],
+            [
+              -79.8605,
+              40.394775
+            ],
+            [
+              -79.859325,
+              40.39475
+            ],
+            [
+              -79.8592875,
+              40.3953
+            ],
+            [
+              -79.86065,
+              40.3954
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "yard_b",
+        "description": "Draft north storage yard",
+        "source": "Draft from Esri World Imagery, with No. 3 furnace and cast house identified from OpenStreetMap ways 870913211 and 868817378."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.856525,
+              40.39595
+            ],
+            [
+              -79.856575,
+              40.3953375
+            ],
+            [
+              -79.8549125,
+              40.39515
+            ],
+            [
+              -79.8546875,
+              40.395775
+            ],
+            [
+              -79.856525,
+              40.39595
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
