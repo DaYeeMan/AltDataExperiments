@@ -1,8 +1,16 @@
 # Corn weather forecast revisions
 
-**Phase:** Forecast and futures timing pilot. The hypothesis is that hotter, drier forecast revisions over the Corn Belt sometimes predict a further rise in December corn futures after the forecast becomes usable. This first pass replays the timing and prices. No statistical model was fitted.
+**Phase:** Simulated trading feasibility. The hypothesis is that hotter, drier forecast revisions over the Corn Belt sometimes predict a further rise in December corn futures after the forecast becomes usable.
 
-[Executed notebook and timing chart](timing-pilot.ipynb) · [Source retrieval](scripts/fetch_data.py)
+[Executed timing pilot](timing-pilot.ipynb) · [Simulated trading notebook](trading-replay.ipynb) · [Source retrieval](scripts/fetch_data.py)
+
+## Simulated trading replay
+
+Compare fixed ridge regressions for price and July seasonality, the same inputs plus the temperature and rainfall revisions, and those inputs plus a crop exposure proxy. The price inputs are the moves from the prior regular close and from the last completed bar before the archive proxy to the hypothetical entry. All models predict the same entry-to-close price change. The simulation takes at most one long or short December corn contract when the forecast exceeds an assumed round-trip cost of 0.50, 1.00 or 2.00 cents per bushel in magnitude. The thresholds and costs are research assumptions.
+
+The crop proxy weights the five weather locations using June 30 USDA state planted acreage. At each point, the rule flags any projected daily high of at least 35°C with four-day rainfall below 12.7 mm. The model uses the net change in the acreage-weighted share flagged by the rule. One point per state cannot measure actual acreage newly exposed to stress, and the rule is a simple proxy for crop conditions. [USDA June Acreage release](https://www.nass.usda.gov/Newsroom/2026/06-30-2026.php) · [State acreage figures](https://www.prairiegrainpartners.com/story-very-few-changes-june-30-acreage-report-8-266600)
+
+July 2026 supplies 20 sessions and 10 expanding-window development predictions after the initial fit. Mean absolute errors were **4.57¢/bu** for price and seasonality, **5.47¢/bu** with simple weather and **5.37¢/bu** with crop exposure. At the 1¢/bu assumed round-trip cost, one-contract net P&L was **−$12.50**, **−$350.00** and **−$350.00**, respectively. July timing outcomes were already examined, so this run verifies the workflow. The notebook scores whole unseen seasons separately when comparable input data are present. No untouched seasons were available.
 
 ## What the replay showed
 
@@ -25,4 +33,4 @@ Among all 20 weekday revisions, the four hot/dry cases had a median **+0.25¢/bu
 
 To reproduce, run the source retrieval script with Python and network access. Then run the notebook with a Python kernel that has Matplotlib and an IANA timezone database. Source files are cached under the ignored data directory. The notebook saves the chart and the timing tables.
 
-**Open question.** Does weather improve a post-entry return forecast beyond the price move already visible at entry? A larger replay would need more growing seasons, a crop-area-weighted signal, a verified live availability delay, and a comparison against price and seasonality on untouched periods.
+**Open question.** Does the simulated comparison hold up on untouched growing seasons? The next evidence requires comparable original forecasts, individual December corn minute bars and contemporaneous acreage data for additional seasons. The execution assumptions also need a verified feed delay and a cost estimate from historical quotes or live observations.
